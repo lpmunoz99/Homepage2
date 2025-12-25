@@ -29,9 +29,9 @@ export default defineConfig([
 		},
   },
 
-  //Node environment (webpack.*.js, babel, jest)
+  //Node environment (webpack.*.js)
   {
-    files: ['webpack.*.js', 'babel.config.js', 'jest.config.js'],
+    files: ['webpack.*.js'],
     plugins: { js },
     extends: ['js/recommended'],
     languageOptions: {
